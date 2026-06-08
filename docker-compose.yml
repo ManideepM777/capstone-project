@@ -77,3 +77,5 @@ services:
 networks:
   bank-network:
     driver: bridge
+
+    # Banking Microservices Project
