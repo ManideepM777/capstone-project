@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: loan-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/loandb
+    username: postgres
+    password: Qwerty@9999
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+    show-sql: true
+
+server:
+  port: 8085
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
